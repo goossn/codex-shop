@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="鼠鼠大厨，十年街角老味道。当日鲜采、手工现做，营业至凌晨，等你回家吃饭。">
+  <title>鼠鼠大厨 · 一餐一饭，皆是人间烟火</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍜</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="announce">
+    🐭 今日主厨推荐：秘制红烧肉，每天限量 80 份，卖完就打烊～
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="鼠鼠大厨 - 返回首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="13" cy="14" r="8" fill="#f7cfa9"/>
+          <circle cx="35" cy="14" r="8" fill="#f7cfa9"/>
+          <circle cx="13" cy="14" r="4" fill="#ffb9c6"/>
+          <circle cx="35" cy="14" r="4" fill="#ffb9c6"/>
+          <rect x="17" y="6" width="14" height="8" rx="3" fill="#fff" stroke="#f0dfca" stroke-width="1.2"/>
+          <rect x="15.5" y="12.5" width="17" height="4" rx="2" fill="#ffb9c6"/>
+          <circle cx="24" cy="27" r="15" fill="#fff3e2" stroke="#f2ddc4" stroke-width="1.2"/>
+          <circle cx="18" cy="26" r="2.2" fill="#6b4a3a"/>
+          <circle cx="30" cy="26" r="2.2" fill="#6b4a3a"/>
+          <circle cx="13" cy="31" r="3" fill="#ffc2cd" opacity=".75"/>
+          <circle cx="35" cy="31" r="3" fill="#ffc2cd" opacity=".75"/>
+          <ellipse cx="24" cy="31.5" rx="2.4" ry="1.8" fill="#e58a8a"/>
+          <path d="M22 35q2 1.8 4 0" fill="none" stroke="#b08a78" stroke-width="1.4" stroke-linecap="round"/>
+          <g stroke="#d4b39e" stroke-width="1.3" stroke-linecap="round">
+            <path d="M9 28h5M9 32h5M39 28h-5M39 32h-5"/>
+          </g>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">鼠鼠大厨</span>
+          <span class="brand-sub">SHUSHU CHEF</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="#about">关于我们</a>
+        <a href="#menu">招牌菜品</a>
+        <a href="#gallery">小馆一角</a>
+        <a href="#reviews">食客评价</a>
+        <a href="#reserve">预订座位</a>
+        <a class="nav-cta" href="#reserve">立即订座</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 首屏 Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal">🐭 营业十年 · 街角的老味道</p>
+          <h1 class="reveal">人间烟火气<br>最抚凡人心</h1>
+          <p class="hero-text reveal">
+            精选当日新鲜食材，坚持手工现做，<br>
+            把一餐一饭的踏实与温暖，端上你的餐桌。
+          </p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#reserve">立即订座</a>
+            <a class="btn btn-ghost" href="#menu">查看招牌菜</a>
+          </div>
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <strong><span class="count" data-target="4.9" data-decimals="1">0</span></strong>
+              <span>食客评分</span>
+            </div>
+            <div class="stat">
+              <strong><span class="count" data-target="120">0</span>+</strong>
+              <span>精选菜品</span>
+            </div>
+            <div class="stat">
+              <strong><span class="count" data-target="10">0</span>年</strong>
+              <span>街角坚守</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <svg class="hero-bowl" viewBox="0 0 520 520" role="img" aria-label="一碗热气腾腾的面">
+            <defs>
+              <radialGradient id="heroBlob" cx="50%" cy="42%" r="65%">
+                <stop offset="0%" stop-color="#ffe7de"/>
+                <stop offset="100%" stop-color="#ffd0c0"/>
+              </radialGradient>
+              <linearGradient id="bowlGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffaf0"/>
+                <stop offset="100%" stop-color="#f1e3c8"/>
+              </linearGradient>
+              <linearGradient id="soupGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#efb04c"/>
+                <stop offset="100%" stop-color="#dc8f2f"/>
+              </linearGradient>
+            </defs>
+
+            <circle cx="260" cy="272" r="226" fill="url(#heroBlob)"/>
+            <ellipse cx="260" cy="452" rx="182" ry="26" fill="rgba(43,33,24,.08)"/>
+
+            <g class="steam" stroke="#ffb39b" stroke-width="9" stroke-linecap="round" fill="none">
+              <path class="steam-line" d="M196 148 q-12 -22 4 -36 q16 -14 -2 -30"/>
+              <path class="steam-line" d="M260 122 q-12 -22 4 -36 q16 -14 -2 -30"/>
+              <path class="steam-line" d="M324 148 q-12 -22 4 -36 q16 -14 -2 -30"/>
+            </g>
+
+            <path d="M105 296 a155 108 0 0 0 310 0 z" fill="url(#bowlGrad)" stroke="#e4d2b2" stroke-width="4"/>
+            <ellipse cx="260" cy="296" rx="155" ry="36" fill="#f2e5c9" stroke="#e4d2b2" stroke-width="4"/>
+            <ellipse cx="260" cy="298" rx="134" ry="28" fill="url(#soupGrad)"/>
+
+            <g fill="none" stroke="#f6e6bd" stroke-width="11" stroke-linecap="round">
+              <path d="M150 306 q24 -12 48 0 q24 12 48 0 q24 -12 48 0 q24 12 48 0"/>
+              <path d="M164 318 q22 -10 44 0 q22 10 44 0 q22 -10 44 0"/>
+              <path d="M186 294 q22 -10 44 0 q22 10 44 0 q22 -10 44 0"/>
+            </g>
+
+            <circle cx="322" cy="294" r="17" fill="#fffaf2" stroke="#eed9b8" stroke-width="2"/>
+            <circle cx="322" cy="294" r="8" fill="#e5a03a"/>
+
+            <path d="M216 300 q-16 -14 -26 -4 q10 -20 30 -14" fill="#79a05e"/>
+            <path d="M240 306 q-14 -18 -24 -10 q8 -22 30 -18" fill="#8bb46f"/>
+            <path d="M198 314 q-18 -6 -22 4 q18 -2 26 -2" fill="#79a05e"/>
+
+            <g stroke="#b3d09a" stroke-width="4" stroke-linecap="round" fill="none">
+              <circle cx="176" cy="300" r="3"/>
+              <circle cx="206" cy="288" r="3"/>
+              <circle cx="150" cy="310" r="3"/>
+            </g>
+
+            <g stroke="#8a5a33" stroke-width="11" stroke-linecap="round">
+              <line x1="352" y1="186" x2="462" y2="336"/>
+              <line x1="380" y1="174" x2="490" y2="324"/>
+            </g>
+            <g fill="#c2410c">
+              <circle cx="126" cy="212" r="7"/>
+              <circle cx="392" cy="226" r="6"/>
+              <circle cx="436" cy="158" r="5"/>
+            </g>
+          </svg>
+
+          <div class="float-card float-card-a">
+            <span class="float-icon">🔥</span>
+            <span><strong>锅气十足</strong><small>猛火现炒</small></span>
+          </div>
+          <div class="float-card float-card-b">
+            <span class="float-icon">🌿</span>
+            <span><strong>当日鲜采</strong><small>清晨到店</small></span>
+          </div>
+
+          <span class="sparkle" style="top:7%;left:12%;animation-delay:.2s">✦</span>
+          <span class="sparkle" style="top:15%;right:7%;animation-delay:.8s">♡</span>
+          <span class="sparkle" style="bottom:20%;left:6%;animation-delay:1.4s">✿</span>
+          <span class="sparkle" style="top:28%;right:15%;animation-delay:2s">♪</span>
+
+          <svg class="mouse-chef" viewBox="0 0 120 110" aria-hidden="true">
+            <circle cx="35" cy="35" r="16" fill="#f7cfa9"/>
+            <circle cx="85" cy="35" r="16" fill="#f7cfa9"/>
+            <circle cx="35" cy="35" r="8" fill="#ffb9c6"/>
+            <circle cx="85" cy="35" r="8" fill="#ffb9c6"/>
+            <rect x="45" y="18" width="30" height="14" rx="5" fill="#fff" stroke="#f0dfca" stroke-width="2"/>
+            <rect x="42" y="31" width="36" height="7" rx="3.5" fill="#ffb9c6"/>
+            <ellipse cx="60" cy="62" rx="34" ry="30" fill="#fff3e2" stroke="#f2ddc4" stroke-width="2.4"/>
+            <circle cx="48" cy="60" r="3.4" fill="#6b4a3a"/>
+            <circle cx="72" cy="60" r="3.4" fill="#6b4a3a"/>
+            <circle cx="36" cy="68" r="5.5" fill="#ffc2cd" opacity=".8"/>
+            <circle cx="84" cy="68" r="5.5" fill="#ffc2cd" opacity=".8"/>
+            <ellipse cx="60" cy="70" rx="3.6" ry="2.6" fill="#e58a8a"/>
+            <path d="M55 77q5 3.5 10 0" fill="none" stroke="#b08a78" stroke-width="2" stroke-linecap="round"/>
+            <g stroke="#d4b39e" stroke-width="1.8" stroke-linecap="round">
+              <path d="M18 62h10M18 68h10M102 62h-10M102 68h-10"/>
+            </g>
+          </svg>
+          <span class="speech-bubble">开饭啦～</span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about">
+        <span>向下探索</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- 关于我们 / 特色 -->
+    <section class="about" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">WHY SHUSHU</p>
+          <h2>为什么是鼠鼠大厨</h2>
+          <p class="section-desc">十年里，我们把简单的菜做成了日常，也把日常做成了惦记。</p>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 8c2 10-6 14-8 22-1 6 4 10 10 10 7 0 12-5 12-12 0-9-7-14-14-20z"/>
+              <path d="M24 8c-2 4-1 8 2 10"/>
+            </svg>
+            <h3>当日鲜采</h3>
+            <p>食材每日清晨到店，卖完即止，绝不过夜。</p>
+          </article>
+          <article class="feature-card reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M12 32v-5a10 10 0 0 1 20 0v5"/>
+              <path d="M10 32h24v5H10z"/>
+              <path d="M16 18h12"/>
+            </svg>
+            <h3>手工现做</h3>
+            <p>拒绝预制菜，一勺一铲都是灶台上的功夫。</p>
+          </article>
+          <article class="feature-card reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="8" y="12" width="32" height="24" rx="4"/>
+              <path d="M8 24h32"/>
+              <path d="M20 18h8M20 30h4"/>
+            </svg>
+            <h3>明厨亮灶</h3>
+            <p>后厨全开放，每一道菜都看得见、信得过。</p>
+          </article>
+          <article class="feature-card reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M31 8a15 15 0 1 0 9 27A17 17 0 0 1 31 8z"/>
+              <path d="M36 12l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>
+            </svg>
+            <h3>深夜食堂</h3>
+            <p>营业至凌晨一点，城市再晚，这里灯还亮着。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 招牌菜品 -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">SIGNATURE DISHES</p>
+          <h2>招牌菜品</h2>
+          <p class="section-desc">菜单常换，这几道始终在列。</p>
+        </header>
+
+        <div class="menu-grid">
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag">推荐</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#ffe7df"/>
+                <ellipse cx="100" cy="148" rx="66" ry="14" fill="#fffdf8" stroke="#ead9c0" stroke-width="2"/>
+                <g stroke="#f3c9a4" stroke-width="5" stroke-linecap="round" fill="none">
+                  <path d="M76 58 q-8 -14 2 -22"/>
+                  <path d="M104 52 q-8 -14 2 -22"/>
+                  <path d="M128 58 q-8 -14 2 -22"/>
+                </g>
+                <ellipse cx="100" cy="116" rx="50" ry="10" fill="rgba(164,71,36,.32)"/>
+                <rect x="58" y="82" width="42" height="34" rx="9" fill="#a44724"/>
+                <rect x="90" y="70" width="44" height="36" rx="9" fill="#b9532c"/>
+                <rect x="120" y="90" width="40" height="32" rx="9" fill="#a44724"/>
+                <path d="M62 86h34M94 74h36M124 94h32" stroke="#d98a5f" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <path d="M66 94l8-3M102 80l8-3M132 100l8-3" stroke="#f2b98b" stroke-width="4" stroke-linecap="round" fill="none"/>
+                <path d="M72 116q8 -8 16 0M108 118q8 -8 16 0" stroke="#7d8f3f" stroke-width="5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>秘制红烧肉</h3>
+                <span class="dish-price">¥58</span>
+              </div>
+              <p>慢炖三小时，入口即化，肥而不腻，配一碗热米饭刚好。</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag tag-new">新品</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#e4f0e2"/>
+                <ellipse cx="100" cy="150" rx="68" ry="13" fill="#fffdf8" stroke="#e2d7c2" stroke-width="2"/>
+                <g stroke="#8fb39a" stroke-width="5" stroke-linecap="round" fill="none">
+                  <path d="M74 58 q-8 -14 2 -22"/>
+                  <path d="M104 52 q-8 -14 2 -22"/>
+                </g>
+                <ellipse cx="92" cy="100" rx="52" ry="23" fill="#eef2f3" stroke="#c7d3d6" stroke-width="3"/>
+                <path d="M140 100q18 -8 30 2q-10 10 -30 2" fill="#eef2f3" stroke="#c7d3d6" stroke-width="3"/>
+                <path d="M52 94q-6 8 0 14" fill="none" stroke="#c7d3d6" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="118" cy="98" r="4" fill="#2f3e3a"/>
+                <path d="M92 96q14 4 28 0" fill="none" stroke="#c7d3d6" stroke-width="3" stroke-linecap="round"/>
+                <path d="M60 96a22 22 0 0 0 20 14" fill="none" stroke="#d9c9ae" stroke-width="4" stroke-linecap="round"/>
+                <path d="M126 86a26 26 0 0 1 16 -4" fill="none" stroke="#d9c9ae" stroke-width="4" stroke-linecap="round"/>
+                <g stroke="#8fbf5a" stroke-width="4" stroke-linecap="round">
+                  <path d="M70 108l34 2"/>
+                  <path d="M66 116l28 2"/>
+                  <path d="M72 100l26 2"/>
+                </g>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>清蒸鲈鱼</h3>
+                <span class="dish-price">¥88</span>
+              </div>
+              <p>现杀活鱼，蒸足八分钟，淋上热油豉汁，鲜嫩到骨。</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag tag-hot">招牌</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#ffe6df"/>
+                <path d="M34 120a66 54 0 0 0 132 0z" fill="#3d3a37"/>
+                <path d="M34 120a66 30 0 0 0 132 0z" fill="#4a4642"/>
+                <path d="M166 122h-12" stroke="#3d3a37" stroke-width="9" stroke-linecap="round"/>
+                <rect x="58" y="100" width="24" height="20" rx="5" fill="#f0d5a8"/>
+                <rect x="88" y="94" width="24" height="20" rx="5" fill="#f7dfb5"/>
+                <rect x="118" y="102" width="24" height="20" rx="5" fill="#f0d5a8"/>
+                <circle cx="70" cy="128" r="7" fill="#c98a4b"/>
+                <circle cx="104" cy="126" r="7" fill="#c98a4b"/>
+                <circle cx="136" cy="130" r="7" fill="#c98a4b"/>
+                <path d="M50 88q6 -14 0 -22M56 96l14 -12" stroke="#d34b32" stroke-width="6" stroke-linecap="round" fill="none"/>
+                <path d="M150 92q4 -14 12 -18" stroke="#d34b32" stroke-width="6" stroke-linecap="round" fill="none"/>
+                <path d="M60 136q8 -6 16 0M112 138q8 -6 16 0" stroke="#8fbf5a" stroke-width="5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>宫保鸡丁</h3>
+                <span class="dish-price">¥46</span>
+              </div>
+              <p>荔枝口微辣回甜，鸡丁滑嫩，花生酥脆，颗颗入味。</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag">经典</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#ffdfd9"/>
+                <g stroke="#d96846" stroke-width="5" stroke-linecap="round" fill="none">
+                  <path d="M74 58 q-8 -14 2 -22"/>
+                  <path d="M104 52 q-8 -14 2 -22"/>
+                  <path d="M130 58 q-8 -14 2 -22"/>
+                </g>
+                <path d="M38 128a62 46 0 0 0 124 0z" fill="#fff8ee" stroke="#e4d2b2" stroke-width="3"/>
+                <ellipse cx="100" cy="128" rx="62" ry="17" fill="#f2e5c9"/>
+                <ellipse cx="100" cy="130" rx="50" ry="13" fill="#d74a2a"/>
+                <rect x="66" y="122" width="24" height="18" rx="4" fill="#fff6ec" opacity=".92"/>
+                <rect x="96" y="116" width="26" height="20" rx="4" fill="#fffdf8" opacity=".95"/>
+                <rect x="126" y="124" width="22" height="16" rx="4" fill="#fff6ec" opacity=".92"/>
+                <circle cx="60" cy="118" r="5" fill="#b34024"/>
+                <circle cx="86" cy="108" r="5" fill="#c94a2b"/>
+                <circle cx="150" cy="114" r="5" fill="#b34024"/>
+                <path d="M64 146q8 -6 16 0M112 148q8 -6 16 0" stroke="#7d8f3f" stroke-width="5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>麻婆豆腐</h3>
+                <span class="dish-price">¥32</span>
+              </div>
+              <p>麻辣鲜香烫，豆腐滚烫嫩，一勺浇饭就是整晚的满足。</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag tag-light">清淡</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#e6f0e4"/>
+                <g stroke="#8fb39a" stroke-width="5" stroke-linecap="round" fill="none">
+                  <path d="M76 58 q-8 -14 2 -22"/>
+                  <path d="M108 52 q-8 -14 2 -22"/>
+                </g>
+                <path d="M40 132a60 44 0 0 0 120 0z" fill="#fffaf1" stroke="#e4d2b2" stroke-width="3"/>
+                <ellipse cx="100" cy="132" rx="60" ry="16" fill="#e9e0b8"/>
+                <path d="M58 126q14 -26 30 -4q6 -18 20 -26q8 18 22 12q10 -4 18 14" fill="#6f9b5c"/>
+                <path d="M66 138q12 -18 26 -2q10 -12 22 -6q8 4 14 -8" fill="#82ad6e"/>
+                <path d="M76 148q6 -12 14 -2M104 150q6 -12 14 -2" stroke="#e9e0b8" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="142" cy="118" r="4" fill="#c96b3a"/>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>上汤时蔬</h3>
+                <span class="dish-price">¥28</span>
+              </div>
+              <p>菜园当日直送，只加老火高汤调味，清甜回甘。</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal">
+            <div class="dish-art">
+              <span class="dish-tag tag-sweet">甜品</span>
+              <svg viewBox="0 0 200 200" aria-hidden="true">
+                <circle cx="100" cy="100" r="92" fill="#fff3e0"/>
+                <path d="M44 132a56 40 0 0 0 112 0z" fill="#fffdf8" stroke="#e9dcbe" stroke-width="3"/>
+                <ellipse cx="100" cy="132" rx="56" ry="15" fill="#f7ecd2"/>
+                <circle cx="82" cy="130" r="9" fill="#fffdf8" stroke="#e5d8b6" stroke-width="2"/>
+                <circle cx="104" cy="126" r="9" fill="#fffdf8" stroke="#e5d8b6" stroke-width="2"/>
+                <circle cx="122" cy="133" r="9" fill="#fffdf8" stroke="#e5d8b6" stroke-width="2"/>
+                <circle cx="92" cy="140" r="9" fill="#fffdf8" stroke="#e5d8b6" stroke-width="2"/>
+                <g fill="#f2c94c">
+                  <circle cx="72" cy="120" r="3"/>
+                  <circle cx="112" cy="114" r="3"/>
+                  <circle cx="136" cy="124" r="3"/>
+                  <circle cx="88" cy="112" r="2.5"/>
+                  <circle cx="128" cy="144" r="2.5"/>
+                  <circle cx="100" cy="148" r="2.5"/>
+                </g>
+                <g stroke="#d9a441" stroke-width="5" stroke-linecap="round" fill="none">
+                  <path d="M152 92q10 4 8 14"/>
+                </g>
+              </svg>
+            </div>
+            <div class="dish-body">
+              <div class="dish-title">
+                <h3>桂花酒酿圆子</h3>
+                <span class="dish-price">¥22</span>
+              </div>
+              <p>手工小圆子配酒酿，撒一把金桂，暖胃又甜心。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 小馆一角 -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">INSIDE THE HOUSE</p>
+          <h2>小馆一角</h2>
+          <p class="section-desc">没有华丽装潢，只有让人想多坐一会儿的角落。</p>
+        </header>
+
+        <div class="gallery-grid">
+          <div class="scene-card scene-warm reveal">
+            <span class="scene-char">暖</span>
+            <div class="scene-copy">
+              <h3>暖灯</h3>
+              <p>每张桌上，都有一盏等你回家的灯。</p>
+            </div>
+          </div>
+          <div class="scene-card scene-fire reveal">
+            <span class="scene-char">火</span>
+            <div class="scene-copy">
+              <h3>灶火</h3>
+              <p>猛火翻勺，是后厨最动听的声音。</p>
+            </div>
+          </div>
+          <div class="scene-card scene-leaf reveal">
+            <span class="scene-char">味</span>
+            <div class="scene-copy">
+              <h3>真味</h3>
+              <p>少一点调料，多一点食材本来的样子。</p>
+            </div>
+          </div>
+          <div class="scene-card scene-yard reveal">
+            <span class="scene-char">闲</span>
+            <div class="scene-copy">
+              <h3>小院</h3>
+              <p>天气好的傍晚，院里的位置总是先被坐满。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 食客评价 -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-kicker">WHAT GUESTS SAY</p>
+          <h2>食客评价</h2>
+          <p class="section-desc">四年里攒下的 2300+ 条好评，我们一条条认真看过。</p>
+        </header>
+
+        <div class="slider reveal" id="reviewSlider">
+          <div class="slider-track" id="reviewTrack">
+            <figure class="review-card">
+              <div class="stars" aria-label="五星好评">★★★★★</div>
+              <blockquote>“每周都来，红烧肉配米饭就是我的快乐源泉，肥而不腻，连汤汁都想拌完。”</blockquote>
+              <figcaption>
+                <span class="avatar">王</span>
+                <span class="who"><strong>王女士</strong><small>老顾客 · 来了 3 年</small></span>
+              </figcaption>
+            </figure>
+            <figure class="review-card">
+              <div class="stars" aria-label="五星好评">★★★★★</div>
+              <blockquote>“加班到深夜，只有这里还亮着灯。一碗热汤下肚，觉得这一天也没那么难。”</blockquote>
+              <figcaption>
+                <span class="avatar">阿</span>
+                <span class="who"><strong>阿凯</strong><small>程序员 · 深夜常客</small></span>
+              </figcaption>
+            </figure>
+            <figure class="review-card">
+              <div class="stars" aria-label="五星好评">★★★★★</div>
+              <blockquote>“带爸妈来过生日，连挑剔的老爸都说吃出了家的味道。环境干干净净，服务也贴心。”</blockquote>
+              <figcaption>
+                <span class="avatar">小</span>
+                <span class="who"><strong>小林</strong><small>新客 · 同事推荐</small></span>
+              </figcaption>
+            </figure>
+            <figure class="review-card">
+              <div class="stars" aria-label="四星半好评">★★★★☆</div>
+              <blockquote>“清蒸鲈鱼是真的鲜，能吃到鱼的甜味。就是周末人多，记得提前订位。”</blockquote>
+              <figcaption>
+                <span class="avatar">陈</span>
+                <span class="who"><strong>陈先生</strong><small>家庭聚餐 · 常客</small></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="slider-nav">
+            <button class="slider-btn" id="prevReview" aria-label="上一条评价">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <div class="slider-dots" id="reviewDots" role="tablist" aria-label="评价翻页"></div>
+            <button class="slider-btn" id="nextReview" aria-label="下一条评价">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 预订座位 -->
+    <section class="reserve" id="reserve">
+      <div class="container reserve-inner">
+        <div class="reserve-info reveal">
+          <p class="section-kicker">RESERVATION</p>
+          <h2>预订座位</h2>
+          <p class="reserve-desc">晚市与节假日座位紧张，建议提前预约，我们会为你留一盏灯。</p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">☎</span>
+              <span><strong>订座电话</strong><a href="tel:4008886666">400-888-6666</a></span>
+            </li>
+            <li>
+              <span class="contact-icon">⌖</span>
+              <span><strong>店铺地址</strong><em>幸福路 88 号（地铁 2 号线幸福路站 A 口）</em></span>
+            </li>
+            <li>
+              <span class="contact-icon">◷</span>
+              <span><strong>营业时间</strong><em>11:00 – 14:30 · 17:00 – 次日 1:00</em></span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="reserve-form reveal" id="reserveForm" novalidate>
+          <h3>填写预约信息</h3>
+          <div class="form-row">
+            <div class="field">
+              <label for="rName">姓名</label>
+              <input type="text" id="rName" name="name" placeholder="怎么称呼您" autocomplete="name">
+              <p class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="rPhone">手机号</label>
+              <input type="tel" id="rPhone" name="phone" placeholder="用于确认预约" autocomplete="tel">
+              <p class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="rDate">日期</label>
+              <input type="date" id="rDate" name="date">
+              <p class="field-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="rTime">时间</label>
+              <input type="time" id="rTime" name="time">
+              <p class="field-error" hidden></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="rGuests">就餐人数</label>
+            <select id="rGuests" name="guests">
+              <option value="">请选择人数</option>
+              <option value="1">1 位</option>
+              <option value="2">2 位</option>
+              <option value="3">3 位</option>
+              <option value="4">4 位</option>
+              <option value="5">5 位</option>
+              <option value="6">6 位</option>
+              <option value="7">7 位</option>
+              <option value="8">8 位以上</option>
+            </select>
+            <p class="field-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="rNote">备注（选填）</label>
+            <textarea id="rNote" name="note" rows="3" placeholder="忌口、特殊要求或庆祝安排……"></textarea>
+          </div>
+          <div class="form-success" id="formSuccess" hidden role="status">
+            ✓ 预约已提交，我们会尽快致电与您确认，期待您的光临。
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">提交预约</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#home" aria-label="鼠鼠大厨 - 返回首页">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="13" cy="14" r="8" fill="#f7cfa9"/>
+            <circle cx="35" cy="14" r="8" fill="#f7cfa9"/>
+            <circle cx="13" cy="14" r="4" fill="#ffb9c6"/>
+            <circle cx="35" cy="14" r="4" fill="#ffb9c6"/>
+            <rect x="17" y="6" width="14" height="8" rx="3" fill="#fff" stroke="#f0dfca" stroke-width="1.2"/>
+            <rect x="15.5" y="12.5" width="17" height="4" rx="2" fill="#ffb9c6"/>
+            <circle cx="24" cy="27" r="15" fill="#fff3e2" stroke="#f2ddc4" stroke-width="1.2"/>
+            <circle cx="18" cy="26" r="2.2" fill="#6b4a3a"/>
+            <circle cx="30" cy="26" r="2.2" fill="#6b4a3a"/>
+            <circle cx="13" cy="31" r="3" fill="#ffc2cd" opacity=".75"/>
+            <circle cx="35" cy="31" r="3" fill="#ffc2cd" opacity=".75"/>
+            <ellipse cx="24" cy="31.5" rx="2.4" ry="1.8" fill="#e58a8a"/>
+            <path d="M22 35q2 1.8 4 0" fill="none" stroke="#b08a78" stroke-width="1.4" stroke-linecap="round"/>
+            <g stroke="#d4b39e" stroke-width="1.3" stroke-linecap="round">
+              <path d="M9 28h5M9 32h5M39 28h-5M39 32h-5"/>
+            </g>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">鼠鼠大厨</span>
+            <span class="brand-sub">SHUSHU CHEF</span>
+          </span>
+        </a>
+        <p>十年如一日，用一餐一饭，陪你过好每一个平凡又滚烫的日子。</p>
+      </div>
+      <div class="footer-col">
+        <h4>快速导航</h4>
+        <a href="#about">关于我们</a>
+        <a href="#menu">招牌菜品</a>
+        <a href="#gallery">小馆一角</a>
+        <a href="#reviews">食客评价</a>
+        <a href="#reserve">预订座位</a>
+      </div>
+      <div class="footer-col">
+        <h4>联系我们</h4>
+        <a href="tel:4008886666">400-888-6666</a>
+        <span>幸福路 88 号</span>
+        <span>每天 11:00 – 次日 1:00</span>
+      </div>
+      <div class="footer-col">
+        <h4>扫码订座</h4>
+        <div class="qr-box" aria-label="微信小程序二维码示意图">🐭 二维码</div>
+        <span class="qr-note">微信扫一扫，提前订位</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        © 2026 鼠鼠大厨 Shushu Chef · 本页面为演示站点
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
