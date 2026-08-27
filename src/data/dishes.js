@@ -1,7 +1,7 @@
 export const dishes = [
   {
     name: '秘制红烧肉',
-    tag: '推荐',
+    tag: '今日推荐菜品',
     price: 58,
     desc: '慢炖三小时，入口即化，肥而不腻，配一碗热米饭刚好。',
     svg: `<svg viewBox="0 0 200 200" aria-hidden="true">
